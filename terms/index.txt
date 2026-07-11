@@ -1,0 +1,260 @@
+1:"$Sreact.fragment"
+3:I[8001,["1","static/chunks/1-789482bab962acfc.js","66","static/chunks/app/terms/page-22797cceddf27f48.js"],""]
+4:I[3632,[],""]
+5:I[4998,[],""]
+6:I[3089,[],"OutletBoundary"]
+8:I[3089,[],"MetadataBoundary"]
+a:I[3089,[],"ViewportBoundary"]
+c:I[1423,[],""]
+:HL["/_next/static/css/3c490c6f55696c3c.css","style"]
+2:T48ad,
+/* ---- Layout container ------------------------------------------------ */
+.arc-shell{width:100%;max-width:1220px;margin-inline:auto;padding-inline:1.15rem;}
+@media(min-width:768px){.arc-shell{padding-inline:2rem;}}
+
+/* ---- CRT overlay ----------------------------------------------------- */
+.arc-crt{position:fixed;inset:0;z-index:60;pointer-events:none;
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      color-mix(in srgb,var(--bg) 46%,transparent) 0px,
+      color-mix(in srgb,var(--bg) 46%,transparent) 1px,
+      transparent 1px,
+      transparent 3px),
+    radial-gradient(120% 90% at 50% 50%,transparent 55%,color-mix(in srgb,var(--bg) 78%,transparent) 100%);
+  mix-blend-mode:normal;animation:arc-flicker 5.5s steps(24) infinite;}
+.arc-crt::after{content:'';position:absolute;left:0;right:0;height:22%;top:-22%;
+  background:linear-gradient(to bottom,transparent,color-mix(in srgb,var(--primary) 8%,transparent),transparent);
+  animation:arc-sweep 7s linear infinite;}
+@keyframes arc-flicker{0%,100%{opacity:.9}48%{opacity:.86}50%{opacity:.97}52%{opacity:.88}}
+@keyframes arc-sweep{0%{top:-22%}100%{top:120%}}
+
+/* ---- Pixel grid backdrop -------------------------------------------- */
+.arc-fielded{position:relative;}
+.arc-fielded::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:
+    linear-gradient(color-mix(in srgb,var(--primary) 8%,transparent) 1px,transparent 1px),
+    linear-gradient(90deg,color-mix(in srgb,var(--primary) 8%,transparent) 1px,transparent 1px);
+  background-size:44px 44px;
+  -webkit-mask-image:radial-gradient(120% 80% at 50% 0%,black,transparent 72%);
+  mask-image:radial-gradient(120% 80% at 50% 0%,black,transparent 72%);}
+
+/* ---- Typography helpers --------------------------------------------- */
+.arc-title{font-family:var(--font-display),sans-serif;font-weight:800;text-transform:uppercase;
+  letter-spacing:.02em;line-height:.92;}
+.arc-neon{color:color-mix(in srgb,var(--primary) 22%,var(--text));
+  text-shadow:0 0 6px color-mix(in srgb,var(--primary) 65%,transparent),
+    0 0 20px color-mix(in srgb,var(--primary) 45%,transparent),
+    0 0 42px color-mix(in srgb,var(--primary) 28%,transparent);}
+.arc-neon-2{color:color-mix(in srgb,var(--accent) 24%,var(--text));
+  text-shadow:0 0 6px color-mix(in srgb,var(--accent) 65%,transparent),
+    0 0 20px color-mix(in srgb,var(--accent) 42%,transparent);}
+.arc-eyebrow{display:inline-flex;align-items:center;gap:.55rem;font-family:var(--font-display),sans-serif;
+  font-size:.7rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;
+  color:color-mix(in srgb,var(--accent) 82%,var(--text));}
+.arc-eyebrow::before{content:'';width:.5rem;height:.5rem;
+  background:var(--accent);box-shadow:0 0 10px var(--accent);animation:arc-blink 1.1s steps(1) infinite;}
+.arc-led{font-family:var(--font-display),sans-serif;font-variant-numeric:tabular-nums;
+  letter-spacing:.06em;color:color-mix(in srgb,var(--accent) 90%,var(--text));
+  text-shadow:0 0 10px color-mix(in srgb,var(--accent) 55%,transparent);}
+
+@keyframes arc-blink{0%,49%{opacity:1}50%,100%{opacity:.12}}
+.arc-blink{animation:arc-blink 1.05s steps(1) infinite;}
+@keyframes arc-press{0%,100%{text-shadow:0 0 10px color-mix(in srgb,var(--primary) 60%,transparent),0 0 26px color-mix(in srgb,var(--primary) 34%,transparent)}
+  50%{text-shadow:0 0 18px color-mix(in srgb,var(--primary) 85%,transparent),0 0 48px color-mix(in srgb,var(--primary) 52%,transparent)}}
+.arc-pressstart{animation:arc-press 1.6s ease-in-out infinite;}
+
+/* ---- Marquee bar (header) ------------------------------------------- */
+.arc-marquee{position:relative;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--surface) 96%,var(--primary)),color-mix(in srgb,var(--bg) 82%,var(--surface)));
+  border-top:2px solid color-mix(in srgb,var(--primary) 55%,transparent);
+  border-bottom:2px solid color-mix(in srgb,var(--accent) 45%,transparent);
+  box-shadow:inset 0 10px 30px -14px color-mix(in srgb,var(--primary) 70%,transparent),
+    0 14px 40px -26px color-mix(in srgb,var(--primary) 70%,transparent);}
+.arc-header{position:sticky;top:0;z-index:50;backdrop-filter:blur(8px);}
+
+.arc-brand{font-family:var(--font-display),sans-serif;font-weight:800;text-transform:uppercase;
+  letter-spacing:.06em;line-height:1;}
+.arc-cartridge{display:inline-grid;place-items:center;width:2.6rem;height:2.2rem;
+  font-family:var(--font-display),sans-serif;font-weight:800;font-size:.82rem;color:var(--bg);
+  background:linear-gradient(150deg,var(--primary),var(--accent));
+  border-radius:5px 5px 3px 3px;box-shadow:0 0 16px -3px color-mix(in srgb,var(--primary) 75%,transparent),
+    inset 0 -3px 0 color-mix(in srgb,var(--bg) 40%,transparent);}
+
+.arc-navbtn{position:relative;font-family:var(--font-display),sans-serif;font-size:.74rem;font-weight:700;
+  letter-spacing:.18em;text-transform:uppercase;padding:.5rem .8rem;border-radius:4px;
+  color:color-mix(in srgb,var(--text) 74%,transparent);
+  border:1px solid transparent;transition:color .2s,border-color .2s,box-shadow .25s,background .25s;}
+.arc-navbtn:hover{color:var(--text);border-color:color-mix(in srgb,var(--primary) 55%,transparent);
+  background:color-mix(in srgb,var(--primary) 12%,transparent);
+  box-shadow:0 0 16px -4px color-mix(in srgb,var(--primary) 70%,transparent);}
+
+/* ---- Attract-mode ticker -------------------------------------------- */
+.arc-ticker{overflow:hidden;white-space:nowrap;
+  border-top:1px solid color-mix(in srgb,var(--primary) 22%,transparent);
+  border-bottom:1px solid color-mix(in srgb,var(--primary) 22%,transparent);
+  background:color-mix(in srgb,var(--bg) 60%,transparent);}
+.arc-ticker__run{display:inline-block;padding-block:.42rem;font-family:var(--font-display),sans-serif;
+  font-size:.68rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;
+  color:color-mix(in srgb,var(--accent) 78%,var(--text));animation:arc-scroll 26s linear infinite;}
+.arc-ticker__run span{padding-inline:1.1rem;color:color-mix(in srgb,var(--text) 55%,transparent);}
+.arc-ticker__run b{color:color-mix(in srgb,var(--primary) 85%,var(--text));font-weight:800;}
+@keyframes arc-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---- Cabinet frame (cards / panels) --------------------------------- */
+.arc-cab{position:relative;display:flex;flex-direction:column;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--surface) 94%,transparent),color-mix(in srgb,var(--bg) 74%,var(--surface)));
+  border:2px solid color-mix(in srgb,var(--primary) 34%,transparent);
+  border-radius:14px 14px 4px 4px;
+  box-shadow:0 0 0 4px color-mix(in srgb,var(--bg) 70%,transparent),
+    0 0 0 5px color-mix(in srgb,var(--primary) 16%,transparent),
+    0 26px 50px -30px color-mix(in srgb,var(--bg) 96%,transparent),
+    inset 0 0 42px -26px color-mix(in srgb,var(--primary) 60%,transparent);
+  overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s;}
+.arc-cab--link:hover{transform:translateY(-6px);
+  border-color:color-mix(in srgb,var(--primary) 68%,transparent);
+  box-shadow:0 0 0 4px color-mix(in srgb,var(--bg) 70%,transparent),
+    0 0 0 5px color-mix(in srgb,var(--primary) 40%,transparent),
+    0 34px 60px -28px color-mix(in srgb,var(--primary) 45%,transparent),
+    inset 0 0 42px -20px color-mix(in srgb,var(--primary) 70%,transparent);}
+.arc-screw{position:absolute;width:6px;height:6px;border-radius:999px;
+  background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--text) 55%,transparent),color-mix(in srgb,var(--bg) 85%,var(--primary)));
+  box-shadow:0 0 0 1px color-mix(in srgb,var(--bg) 80%,transparent);}
+.arc-screw--tl{top:8px;left:8px}.arc-screw--tr{top:8px;right:8px}
+.arc-screw--bl{bottom:8px;left:8px}.arc-screw--br{bottom:8px;right:8px}
+
+/* lit marquee strip inside a cabinet */
+.arc-cabtop{display:flex;align-items:center;justify-content:space-between;gap:.75rem;
+  padding:.6rem .95rem;font-family:var(--font-display),sans-serif;font-weight:800;text-transform:uppercase;
+  letter-spacing:.05em;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--primary) 26%,var(--surface)),color-mix(in srgb,var(--bg) 60%,var(--surface)));
+  border-bottom:2px solid color-mix(in srgb,var(--primary) 45%,transparent);
+  box-shadow:inset 0 8px 20px -14px color-mix(in srgb,var(--primary) 90%,transparent);}
+
+/* ---- Screen bezel (wraps PlaceholderCanvas) ------------------------- */
+.arc-screen{position:relative;padding:12px;border-radius:10px;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--bg) 60%,var(--surface)),color-mix(in srgb,var(--bg) 92%,transparent));
+  box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--primary) 22%,transparent),
+    inset 0 0 34px -6px color-mix(in srgb,var(--bg) 96%,transparent);}
+.arc-screen::after{content:'';position:absolute;inset:12px;border-radius:8px;pointer-events:none;
+  background:radial-gradient(120% 120% at 50% 0%,transparent 60%,color-mix(in srgb,var(--bg) 70%,transparent) 100%);}
+.arc-screen > *{border-radius:8px;}
+
+/* ---- Control deck (joystick + buttons) ------------------------------ */
+.arc-deck{display:flex;align-items:center;gap:1rem;padding:.75rem .95rem;
+  border-top:1px solid color-mix(in srgb,var(--primary) 20%,transparent);
+  background:color-mix(in srgb,var(--bg) 42%,transparent);}
+.arc-joy{position:relative;width:30px;height:30px;flex:none;}
+.arc-joy__base{position:absolute;bottom:0;left:50%;translate:-50% 0;width:24px;height:9px;border-radius:999px;
+  background:radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--text) 24%,var(--surface)),color-mix(in srgb,var(--bg) 80%,transparent));}
+.arc-joy__shaft{position:absolute;bottom:5px;left:50%;translate:-50% 0;width:4px;height:15px;border-radius:2px;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--text) 40%,transparent),color-mix(in srgb,var(--bg) 70%,transparent));}
+.arc-joy__ball{position:absolute;top:0;left:50%;translate:-50% 0;width:14px;height:14px;border-radius:999px;
+  background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--accent) 55%,var(--text)),color-mix(in srgb,var(--accent) 70%,var(--bg)));
+  box-shadow:0 0 12px -2px color-mix(in srgb,var(--accent) 75%,transparent);}
+.arc-pad{display:flex;gap:.4rem;}
+.arc-key{width:14px;height:14px;border-radius:999px;
+  box-shadow:0 0 10px -2px color-mix(in srgb,var(--primary) 70%,transparent),inset 0 -2px 0 color-mix(in srgb,var(--bg) 45%,transparent);}
+.arc-key--a{background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--primary) 60%,var(--text)),var(--primary));}
+.arc-key--b{background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--accent) 60%,var(--text)),var(--accent));}
+.arc-key--c{background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--text) 45%,var(--surface)),color-mix(in srgb,var(--surface) 60%,var(--bg)));}
+
+/* ---- Arcade push buttons (links) ------------------------------------ */
+.arc-btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  font-family:var(--font-display),sans-serif;font-weight:800;font-size:.8rem;letter-spacing:.12em;
+  text-transform:uppercase;padding:.85rem 1.4rem;border-radius:8px;cursor:pointer;
+  transition:transform .16s,box-shadow .3s,filter .3s;white-space:nowrap;}
+.arc-btn--primary{color:var(--bg);
+  background:radial-gradient(120% 160% at 50% 0%,color-mix(in srgb,var(--primary) 55%,var(--text)),var(--primary));
+  box-shadow:0 6px 0 color-mix(in srgb,var(--primary) 45%,var(--bg)),0 14px 30px -12px color-mix(in srgb,var(--primary) 80%,transparent);}
+.arc-btn--primary:hover{transform:translateY(2px);filter:brightness(1.08);
+  box-shadow:0 4px 0 color-mix(in srgb,var(--primary) 45%,var(--bg)),0 16px 34px -12px color-mix(in srgb,var(--primary) 90%,transparent);}
+.arc-btn--accent{color:var(--bg);
+  background:radial-gradient(120% 160% at 50% 0%,color-mix(in srgb,var(--accent) 55%,var(--text)),var(--accent));
+  box-shadow:0 6px 0 color-mix(in srgb,var(--accent) 45%,var(--bg)),0 14px 30px -12px color-mix(in srgb,var(--accent) 80%,transparent);}
+.arc-btn--accent:hover{transform:translateY(2px);filter:brightness(1.08);
+  box-shadow:0 4px 0 color-mix(in srgb,var(--accent) 45%,var(--bg)),0 16px 34px -12px color-mix(in srgb,var(--accent) 90%,transparent);}
+.arc-btn--ghost{color:color-mix(in srgb,var(--primary) 88%,var(--text));background:color-mix(in srgb,var(--surface) 55%,transparent);
+  border:2px solid color-mix(in srgb,var(--primary) 45%,transparent);}
+.arc-btn--ghost:hover{transform:translateY(-1px);border-color:color-mix(in srgb,var(--primary) 78%,transparent);
+  box-shadow:0 0 22px -6px color-mix(in srgb,var(--primary) 70%,transparent);color:var(--text);}
+.arc-btn[aria-disabled='true']{opacity:.55;cursor:not-allowed;filter:grayscale(.2);}
+
+/* ---- Credit / tag chips --------------------------------------------- */
+.arc-credit{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--font-display),sans-serif;
+  font-size:.62rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;padding:.28rem .55rem;border-radius:4px;
+  color:color-mix(in srgb,var(--accent) 88%,var(--text));
+  background:color-mix(in srgb,var(--accent) 12%,transparent);
+  border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);}
+.arc-tag{display:inline-flex;align-items:center;gap:.35rem;font-family:var(--font-display),sans-serif;
+  font-size:.62rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:.28rem .55rem;border-radius:4px;
+  color:color-mix(in srgb,var(--primary) 90%,var(--text));
+  background:color-mix(in srgb,var(--primary) 12%,transparent);
+  border:1px solid color-mix(in srgb,var(--primary) 38%,transparent);}
+
+/* ---- Coin slot motif ------------------------------------------------ */
+.arc-coin{display:inline-grid;place-items:center;width:2.9rem;height:2.9rem;border-radius:8px;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--surface) 90%,transparent),color-mix(in srgb,var(--bg) 70%,var(--surface)));
+  border:2px solid color-mix(in srgb,var(--primary) 45%,transparent);position:relative;}
+.arc-coin::before{content:'';width:1.4rem;height:.34rem;border-radius:2px;
+  background:color-mix(in srgb,var(--bg) 92%,transparent);
+  box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--primary) 50%,transparent),0 0 12px -2px color-mix(in srgb,var(--primary) 60%,transparent);}
+
+/* ---- High-score table ----------------------------------------------- */
+.arc-hi{width:100%;border-collapse:collapse;font-family:var(--font-display),sans-serif;}
+.arc-hi thead th{font-size:.66rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;
+  color:color-mix(in srgb,var(--accent) 80%,var(--text));padding:.9rem 1rem;text-align:left;
+  border-bottom:2px dashed color-mix(in srgb,var(--primary) 30%,transparent);}
+.arc-hi tbody td{padding:.85rem 1rem;border-bottom:1px dashed color-mix(in srgb,var(--primary) 14%,transparent);
+  font-size:.9rem;}
+.arc-hi tbody tr{transition:background .25s;}
+.arc-hi tbody tr:hover{background:color-mix(in srgb,var(--primary) 9%,transparent);}
+.arc-rank{font-weight:800;letter-spacing:.08em;color:color-mix(in srgb,var(--text) 55%,transparent);}
+.arc-rank--top{color:var(--bg);display:inline-grid;place-items:center;min-width:2.1rem;padding:.15rem .35rem;border-radius:4px;
+  background:linear-gradient(150deg,var(--primary),var(--accent));
+  box-shadow:0 0 16px -4px color-mix(in srgb,var(--primary) 80%,transparent);}
+.arc-initials{font-weight:800;letter-spacing:.24em;color:color-mix(in srgb,var(--primary) 30%,var(--text));
+  text-shadow:0 0 10px color-mix(in srgb,var(--primary) 40%,transparent);}
+
+/* ---- Forms ---------------------------------------------------------- */
+.arc-label{display:block;font-family:var(--font-display),sans-serif;font-size:.64rem;font-weight:800;
+  letter-spacing:.2em;text-transform:uppercase;color:color-mix(in srgb,var(--accent) 78%,var(--text));margin-bottom:.5rem;}
+.arc-field{width:100%;background:color-mix(in srgb,var(--bg) 55%,transparent);
+  border:2px solid color-mix(in srgb,var(--primary) 26%,transparent);border-radius:6px;
+  padding:.8rem .95rem;color:var(--text);font-size:.95rem;font-family:var(--font-body),sans-serif;
+  transition:border-color .25s,box-shadow .25s;}
+.arc-field::placeholder{color:color-mix(in srgb,var(--muted) 85%,transparent);}
+.arc-field:focus{outline:none;border-color:color-mix(in srgb,var(--primary) 62%,transparent);
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--primary) 18%,transparent),0 0 20px -6px color-mix(in srgb,var(--primary) 70%,transparent);}
+
+/* ---- Accordion ------------------------------------------------------ */
+.arc-acc{border:2px solid color-mix(in srgb,var(--primary) 22%,transparent);border-radius:8px;overflow:hidden;
+  background:color-mix(in srgb,var(--surface) 45%,transparent);}
+.arc-acc + .arc-acc{margin-top:.7rem;}
+.arc-acc summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer;list-style:none;
+  padding:1rem 1.15rem;font-family:var(--font-display),sans-serif;font-weight:700;font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em;transition:color .25s,background .25s;}
+.arc-acc summary::-webkit-details-marker{display:none;}
+.arc-acc summary:hover{color:color-mix(in srgb,var(--primary) 88%,var(--text));background:color-mix(in srgb,var(--primary) 8%,transparent);}
+.arc-acc__q::before{content:'\25B8 ';color:var(--accent);}
+.arc-acc[open] .arc-acc__q::before{content:'\25BE ';}
+.arc-acc__sign{font-family:var(--font-display),sans-serif;font-weight:800;color:var(--primary);transition:transform .3s;}
+.arc-acc[open] .arc-acc__sign{transform:rotate(45deg);}
+.arc-acc__a{padding:0 1.15rem 1.15rem;color:var(--muted);font-size:.95rem;line-height:1.7;font-family:var(--font-body),sans-serif;}
+
+/* ---- Prose (blog / legal) ------------------------------------------- */
+.arc-prose p{margin-bottom:1.2rem;color:color-mix(in srgb,var(--text) 80%,transparent);
+  font-size:1.04rem;line-height:1.78;font-family:var(--font-body),sans-serif;}
+.arc-prose p:first-of-type::first-letter{font-family:var(--font-display),sans-serif;font-weight:800;
+  font-size:3rem;float:left;line-height:.78;padding:.25rem .65rem 0 0;color:var(--primary);
+  text-shadow:0 0 16px color-mix(in srgb,var(--primary) 55%,transparent);}
+
+/* ---- CSS-only mobile menu ------------------------------------------- */
+.arc-mtoggle{display:none;}
+.arc-mpanel{display:none;border-top:2px solid color-mix(in srgb,var(--primary) 30%,transparent);
+  background:color-mix(in srgb,var(--bg) 96%,transparent);}
+.arc-mtoggle:checked ~ .arc-mpanel{display:block;}
+0:{"P":null,"b":"LNki_VX3tAfjZV39cDL-k","p":"","c":["","terms",""],"i":false,"f":[[["",{"children":["terms",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/3c490c6f55696c3c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-variant":"vapor","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":":root{--bg:#120b28;--surface:#1a1236;--primary:#84d1eb;--accent:#e37892;--text:#f7f6f9;--muted:#8176a7;--font-display:\"Big Shoulders Display\";--font-body:\"Outfit\";}"}}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":"anonymous"}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"}]]}],["$","body",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],["$","header",null,{"className":"arc-header","children":[["$","div",null,{"className":"arc-marquee","children":["$","div",null,{"className":"arc-shell flex items-center justify-between h-[66px]","children":[["$","$L3",null,{"href":"/","className":"flex items-center gap-3","children":[["$","span",null,{"className":"arc-cartridge","children":"SP"}],["$","span",null,{"className":"arc-brand text-[1.15rem] arc-neon","children":"Scarlet Pavilion"}]]}],["$","nav",null,{"className":"hidden md:flex items-center gap-1.5","children":[["$","$L3","/games/",{"href":"/games/","className":"arc-navbtn","children":"Cabinets"}],["$","$L3","/categories/",{"href":"/categories/","className":"arc-navbtn","children":"Worlds"}],["$","$L3","/leaderboard/",{"href":"/leaderboard/","className":"arc-navbtn","children":"Hi-Scores"}],["$","$L3","/blog/",{"href":"/blog/","className":"arc-navbtn","children":"Log"}],["$","$L3","/about/",{"href":"/about/","className":"arc-navbtn","children":"About"}]]}],["$","div",null,{"className":"hidden md:flex items-center gap-3","children":[["$","span",null,{"className":"arc-credit arc-blink","children":"● Insert coin"}],["$","$L3",null,{"href":"/games/","className":"arc-btn arc-btn--primary !py-2.5 !px-4 !text-[0.7rem]","children":"Play now"}]]}],["$","label",null,{"className":"md:hidden inline-grid place-items-center w-10 h-10 rounded-md border-2 border-[color-mix(in_srgb,var(--primary)_45%,transparent)] cursor-pointer","children":[["$","input",null,{"type":"checkbox","id":"arc-nav","className":"arc-mtoggle peer","hidden":true}],["$","svg",null,{"width":20,"height":20,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":1.7,"strokeLinecap":"round","strokeLinejoin":"round","className":"peer-checked:hidden","children":["$","path",null,{"d":"M4 7h16M4 12h16M4 17h16"}]}],["$","svg",null,{"width":20,"height":20,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":1.7,"strokeLinecap":"round","strokeLinejoin":"round","className":"hidden peer-checked:block","children":["$","path",null,{"d":"M6 6l12 12M18 6 6 18"}]}],["$","div",null,{"className":"arc-mpanel absolute left-0 right-0 top-[66px]","children":["$","nav",null,{"className":"arc-shell flex flex-col py-3","children":[["$","$L3","/games/",{"href":"/games/","className":"py-3 font-[var(--font-display)] font-bold uppercase tracking-[0.14em] text-[0.85rem] border-b border-[color-mix(in_srgb,var(--primary)_16%,transparent)] last:border-none","children":"Cabinets"}],["$","$L3","/categories/",{"href":"/categories/","className":"py-3 font-[var(--font-display)] font-bold uppercase tracking-[0.14em] text-[0.85rem] border-b border-[color-mix(in_srgb,var(--primary)_16%,transparent)] last:border-none","children":"Worlds"}],["$","$L3","/leaderboard/",{"href":"/leaderboard/","className":"py-3 font-[var(--font-display)] font-bold uppercase tracking-[0.14em] text-[0.85rem] border-b border-[color-mix(in_srgb,var(--primary)_16%,transparent)] last:border-none","children":"Hi-Scores"}],["$","$L3","/blog/",{"href":"/blog/","className":"py-3 font-[var(--font-display)] font-bold uppercase tracking-[0.14em] text-[0.85rem] border-b border-[color-mix(in_srgb,var(--primary)_16%,transparent)] last:border-none","children":"Log"}],["$","$L3","/about/",{"href":"/about/","className":"py-3 font-[var(--font-display)] font-bold uppercase tracking-[0.14em] text-[0.85rem] border-b border-[color-mix(in_srgb,var(--primary)_16%,transparent)] last:border-none","children":"About"}],["$","$L3","/contact/",{"href":"/contact/","className":"py-3 font-[var(--font-display)] font-bold uppercase tracking-[0.14em] text-[0.85rem] border-b border-[color-mix(in_srgb,var(--primary)_16%,transparent)] last:border-none","children":"Contact"}]]}]}]]}]]}]}],["$","div",null,{"className":"arc-ticker","children":["$","div",null,{"className":"arc-ticker__run","children":[["$","span","0",{"className":"inline-block","aria-hidden":false,"children":[["$","span","0",{"children":[["$","b",null,{"children":"▸"}]," ","Insert coin"]}],["$","span","1",{"children":[["$","b",null,{"children":"▸"}]," ","Press start"]}],["$","span","2",{"children":[["$","b",null,{"children":"▸"}]," ","High score challenge"]}],["$","span","3",{"children":[["$","b",null,{"children":"▸"}]," ","Player 1 ready"]}],["$","span","4",{"children":[["$","b",null,{"children":"▸"}]," ","No downloads — instant play"]}],["$","span","5",{"children":[["$","b",null,{"children":"▸"}]," ","Game on"]}]]}],["$","span","1",{"className":"inline-block","aria-hidden":true,"children":[["$","span","0",{"children":[["$","b",null,{"children":"▸"}]," ","Insert coin"]}],["$","span","1",{"children":[["$","b",null,{"children":"▸"}]," ","Press start"]}],["$","span","2",{"children":[["$","b",null,{"children":"▸"}]," ","High score challenge"]}],["$","span","3",{"children":[["$","b",null,{"children":"▸"}]," ","Player 1 ready"]}],["$","span","4",{"children":[["$","b",null,{"children":"▸"}]," ","No downloads — instant play"]}],["$","span","5",{"children":[["$","b",null,{"children":"▸"}]," ","Game on"]}]]}]]}]}]]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[],["$","section",null,{"className":"shell min-h-[60vh] grid place-items-center py-24 text-center","children":["$","div",null,{"className":"reveal","children":[["$","p",null,{"className":"font-display text-[7rem] sm:text-[10rem] font-bold leading-none text-gradient glow","children":"404"}],["$","h1",null,{"className":"mt-2 font-display text-2xl font-semibold","children":"This screen went dark"}],["$","p",null,{"className":"mt-3 text-[var(--muted)] max-w-sm mx-auto","children":"The page you're after isn't here. Let's get you back to the games."}],["$","$L3",null,{"href":"/","className":"btn btn-primary mt-8","children":["Back to home ",["$","svg",null,{"width":16,"height":16,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":1.7,"strokeLinecap":"round","strokeLinejoin":"round","children":[["$","path",null,{"d":"M5 12h14"}],["$","path",null,{"d":"m13 6 6 6-6 6"}]]}]]}]]}]}]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"mt-28","children":[["$","div",null,{"className":"arc-marquee","children":["$","div",null,{"className":"arc-shell py-4 flex items-center justify-center gap-3","children":[["$","span",null,{"className":"arc-title arc-neon text-sm tracking-[0.3em]","children":"Game over"}],["$","span",null,{"className":"arc-credit arc-blink","children":"Insert coin to continue"}]]}]}],["$","div",null,{"className":"arc-shell py-16","children":[["$","div",null,{"className":"grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1fr]","children":[["$","div",null,{"className":"max-w-sm","children":[["$","$L3",null,{"href":"/","className":"flex items-center gap-3","children":[["$","span",null,{"className":"arc-cartridge","children":"SP"}],["$","span",null,{"className":"arc-brand text-[1.1rem]","children":"Scarlet Pavilion"}]]}],["$","p",null,{"className":"mt-4 text-[var(--muted)] text-[0.92rem] leading-relaxed","children":"Drop in, level up, and let Scarlet Pavilion do the rest."}],["$","a",null,{"href":"mailto:hello@scarletpavilion.gg","className":"mt-5 inline-block text-[0.88rem] text-[var(--accent)] hover:opacity-80 transition-opacity","children":"hello@scarletpavilion.gg"}]]}],["$","div",null,{"children":[["$","h4",null,{"className":"font-[var(--font-display)] text-[0.66rem] font-extrabold uppercase tracking-[0.22em] text-[var(--accent)] mb-4","children":"Explore"}],["$","ul",null,{"className":"space-y-2.5","children":[["$","li","/games/",{"children":["$","$L3",null,{"href":"/games/","className":"text-[0.9rem] text-[var(--muted)] hover:text-[var(--primary)] transition-colors","children":"All cabinets"}]}],["$","li","/categories/",{"children":["$","$L3",null,{"href":"/categories/","className":"text-[0.9rem] text-[var(--muted)] hover:text-[var(--primary)] transition-colors","children":"Worlds"}]}],["$","li","/leaderboard/",{"children":["$","$L3",null,{"href":"/leaderboard/","className":"text-[0.9rem] text-[var(--muted)] hover:text-[var(--primary)] transition-colors","children":"Hi-scores"}]}],["$","li","/blog/",{"children":["$","$L3",null,{"href":"/blog/","className":"text-[0.9rem] text-[var(--muted)] hover:text-[var(--primary)] transition-colors","children":"Game log"}]}]]}]]}],["$","div",null,{"children":[["$","h4",null,{"className":"font-[var(--font-display)] text-[0.66rem] font-extrabold uppercase tracking-[0.22em] text-[var(--accent)] mb-4","children":"Company"}],["$","ul",null,{"className":"space-y-2.5","children":[["$","li","/about/",{"children":["$","$L3",null,{"href":"/about/","className":"text-[0.9rem] text-[var(--muted)] hover:text-[var(--primary)] transition-colors","children":"About"}]}],["$","li","/contact/",{"children":["$","$L3",null,{"href":"/contact/","className":"text-[0.9rem] text-[var(--muted)] hover:text-[var(--primary)] transition-colors","children":"Contact"}]}],["$","li","/faq/",{"children":["$","$L3",null,{"href":"/faq/","className":"text-[0.9rem] text-[var(--muted)] hover:text-[var(--primary)] transition-colors","children":"FAQ"}]}]]}]]}],["$","div",null,{"children":[["$","h4",null,{"className":"font-[var(--font-display)] text-[0.66rem] font-extrabold uppercase tracking-[0.22em] text-[var(--accent)] mb-4","children":"Legal"}],["$","ul",null,{"className":"space-y-2.5","children":[["$","li","/privacy/",{"children":["$","$L3",null,{"href":"/privacy/","className":"text-[0.9rem] text-[var(--muted)] hover:text-[var(--primary)] transition-colors","children":"Privacy"}]}],["$","li","/terms/",{"children":["$","$L3",null,{"href":"/terms/","className":"text-[0.9rem] text-[var(--muted)] hover:text-[var(--primary)] transition-colors","children":"Terms"}]}],["$","li","/cookies/",{"children":["$","$L3",null,{"href":"/cookies/","className":"text-[0.9rem] text-[var(--muted)] hover:text-[var(--primary)] transition-colors","children":"Cookies"}]}]]}]]}]]}],["$","div",null,{"className":"mt-14 pt-6 border-t-2 border-dashed border-[color-mix(in_srgb,var(--primary)_18%,transparent)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3","children":[["$","p",null,{"className":"text-[0.78rem] text-[var(--muted)] font-[var(--font-display)] uppercase tracking-[0.14em]","children":["© ",2026," ","Scarlet Pavilion Interactive Ltd."]}],["$","p",null,{"className":"text-[0.78rem] text-[var(--muted)] font-[var(--font-display)] uppercase tracking-[0.14em]","children":"Instant-play browser arcade · 1 credit = 1 play"}]]}]]}]]}],["$","div",null,{"className":"arc-crt","aria-hidden":true}]]}]]}]]}],{"children":["terms",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","terms","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[[["$","section",null,{"className":"arc-fielded arc-shell pt-16 sm:pt-24 pb-6","children":["$undefined",["$","span",null,{"className":"arc-eyebrow reveal","children":"Legal"}],["$","h1",null,{"className":"arc-title arc-neon mt-5 text-[13vw] sm:text-6xl lg:text-[4.6rem] max-w-4xl reveal d-1","children":"Terms of Service"}],["$","p",null,{"className":"mt-6 max-w-2xl text-[var(--muted)] text-[1.05rem] leading-relaxed reveal d-2","children":"The ground rules for using Scarlet Pavilion. By visiting the site, you agree to these terms."}]]}],["$","section",null,{"className":"arc-shell py-10","children":[["$","p",null,{"className":"arc-led text-[0.72rem] uppercase tracking-[0.18em] mb-10 reveal","children":["Last updated: ","July 2026"]}],["$","div",null,{"className":"max-w-3xl space-y-10","children":[["$","div","0",{"className":"reveal d-1","children":[["$","h2",null,{"className":"arc-title text-xl mb-3 flex items-center gap-3","children":[["$","span",null,{"className":"arc-led text-sm","children":"01"}],"Acceptance of terms"]}],["$","div",null,{"className":"space-y-3 pl-9","children":[["$","p","0",{"className":"text-[0.98rem] leading-relaxed text-[var(--muted)] font-[var(--font-body)]","children":"These Terms of Service govern your use of Scarlet Pavilion, operated by Scarlet Pavilion Interactive Ltd.. If you do not agree with any part of these terms, please do not use the site."}]]}]]}],["$","div","1",{"className":"reveal d-2","children":[["$","h2",null,{"className":"arc-title text-xl mb-3 flex items-center gap-3","children":[["$","span",null,{"className":"arc-led text-sm","children":"02"}],"Use of the service"]}],["$","div",null,{"className":"space-y-3 pl-9","children":[["$","p","0",{"className":"text-[0.98rem] leading-relaxed text-[var(--muted)] font-[var(--font-body)]","children":"Scarlet Pavilion provides free, browser-based games for personal entertainment."}],["$","p","1",{"className":"text-[0.98rem] leading-relaxed text-[var(--muted)] font-[var(--font-body)]","children":"You agree not to misuse the service, attempt to disrupt it, or access it through automated means that place unreasonable load on our systems."}]]}]]}],["$","div","2",{"className":"reveal d-3","children":[["$","h2",null,{"className":"arc-title text-xl mb-3 flex items-center gap-3","children":[["$","span",null,{"className":"arc-led text-sm","children":"03"}],"Intellectual property"]}],["$","div",null,{"className":"space-y-3 pl-9","children":[["$","p","0",{"className":"text-[0.98rem] leading-relaxed text-[var(--muted)] font-[var(--font-body)]","children":"All branding, design, text, and game content on Scarlet Pavilion are the property of Scarlet Pavilion Interactive Ltd. or its licensors and are protected by applicable law."}],["$","p","1",{"className":"text-[0.98rem] leading-relaxed text-[var(--muted)] font-[var(--font-body)]","children":"You may not copy, redistribute, or create derivative works without written permission."}]]}]]}],["$","div","3",{"className":"reveal d-4","children":[["$","h2",null,{"className":"arc-title text-xl mb-3 flex items-center gap-3","children":[["$","span",null,{"className":"arc-led text-sm","children":"04"}],"Disclaimer"]}],["$","div",null,{"className":"space-y-3 pl-9","children":[["$","p","0",{"className":"text-[0.98rem] leading-relaxed text-[var(--muted)] font-[var(--font-body)]","children":"The service is provided \"as is\" and \"as available\" without warranties of any kind. We do not guarantee the site will be uninterrupted or error-free."}]]}]]}],["$","div","4",{"className":"reveal d-5","children":[["$","h2",null,{"className":"arc-title text-xl mb-3 flex items-center gap-3","children":[["$","span",null,{"className":"arc-led text-sm","children":"05"}],"Limitation of liability"]}],["$","div",null,{"className":"space-y-3 pl-9","children":[["$","p","0",{"className":"text-[0.98rem] leading-relaxed text-[var(--muted)] font-[var(--font-body)]","children":"To the fullest extent permitted by law, Scarlet Pavilion Interactive Ltd. shall not be liable for any indirect or consequential damages arising from your use of the service."}]]}]]}],["$","div","5",{"className":"reveal d-6","children":[["$","h2",null,{"className":"arc-title text-xl mb-3 flex items-center gap-3","children":[["$","span",null,{"className":"arc-led text-sm","children":"06"}],"Changes & contact"]}],["$","div",null,{"className":"space-y-3 pl-9","children":[["$","p","0",{"className":"text-[0.98rem] leading-relaxed text-[var(--muted)] font-[var(--font-body)]","children":"We may update these terms from time to time. Continued use of the site after changes constitutes acceptance of the revised terms."}],["$","p","1",{"className":"text-[0.98rem] leading-relaxed text-[var(--muted)] font-[var(--font-body)]","children":"Questions? Contact hello@scarletpavilion.gg."}]]}]]}]]}]]}]],null,["$","$L6",null,{"children":"$L7"}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","eCccU47Aoqxj0sYMo_Wih",{"children":[["$","$L8",null,{"children":"$L9"}],["$","$La",null,{"children":"$Lb"}],null]}]]}],false]],"m":"$undefined","G":["$c","$undefined"],"s":false,"S":true}
+b:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"name":"theme-color","content":"#120b28"}]]
+9:[["$","meta","0",{"charSet":"utf-8"}],["$","title","1",{"children":"Terms of Service · Scarlet Pavilion"}],["$","meta","2",{"name":"description","content":"Scarlet Pavilion turns Puzzle, Idle, Racing, Strategy, and Arcade into a single instant-play destination. Everything runs straight in the browser, nothing asks for a download, and the only commitment is however long you decide to stay."}],["$","meta","3",{"name":"application-name","content":"Scarlet Pavilion"}],["$","meta","4",{"property":"og:title","content":"Scarlet Pavilion — Drop in, level up, and let Scarlet Pavilion do the rest."}],["$","meta","5",{"property":"og:description","content":"Scarlet Pavilion turns Puzzle, Idle, Racing, Strategy, and Arcade into a single instant-play destination. Everything runs straight in the browser, nothing asks for a download, and the only commitment is however long you decide to stay."}],["$","meta","6",{"property":"og:site_name","content":"Scarlet Pavilion"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Scarlet Pavilion"}],["$","meta","10",{"name":"twitter:description","content":"Scarlet Pavilion turns Puzzle, Idle, Racing, Strategy, and Arcade into a single instant-play destination. Everything runs straight in the browser, nothing asks for a download, and the only commitment is however long you decide to stay."}]]
+7:null
